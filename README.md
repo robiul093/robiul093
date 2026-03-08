@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Robiul Hasan
 
 🚀 A passionate Frontend Developer with a focus on **React**, **Next.js**, and modern web technologies.  
-🎓 Final-year BSc in Mathematics, National University  
+🎓 Final-year BSc in Mathematics, National University.
 
 -----
 
